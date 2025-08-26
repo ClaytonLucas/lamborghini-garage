@@ -1,0 +1,63 @@
+import { StyleSheet } from "react-native";
+
+const styles = StyleSheet.create({
+  imageContainer: {
+    flex: 1,
+    width:'100%',
+    height:'100%',
+    overflow: "hidden",
+    borderRadius: 8,
+  },
+  logoContainer: {
+    alignItems: "center",
+    justifyContent: "center",
+    width: "100%",
+    height: 200,
+    resizeMode: "contain"
+  },
+  imageLogo: {
+    flex: 1,
+    width: "65%",
+    resizeMode: "contain",
+  },
+  carBrand: {
+    color: "#fff",
+    fontWeight: "400",
+    fontSize: 18,
+    fontStyle: "italic",
+  },
+  carName: {
+    color: '#fff',
+    fontSize: 20,
+    fontWeight: "bold",
+    textAlign: "center",
+  },
+  image: {
+    flex: 1,
+    marginBottom: 10,
+    width: "100%",
+    height: "100%",
+    resizeMode: "contain",
+  },
+  priceLabelContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-around",
+    // padding: 12,
+    // borderTopWidth: 1,
+    // borderTopColor: "#ccc",
+    paddingBottom: 10,
+    marginTop: 10,
+  },
+  priceLabel: {
+    color: "#fff",
+    fontSize: 22,
+    fontWeight: "bold",
+  },
+  priceValue: {
+    color: "#fff",
+    fontWeight: "bold",
+  },
+});
+
+export default styles;
